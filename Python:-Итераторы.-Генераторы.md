@@ -90,7 +90,7 @@ def alphavite(n):
     for i in range(n):
         yield alph[i]
 ```
-```
+```python
 #вызываем функцию
 abc = alphavite(4)
 
